@@ -1,0 +1,27 @@
+* phone
+* movie camera
+* soccer
+* rugby
+* golf
+* baseball
+* football
+* tennis
+* table tennis
+* guitar
+* violin
+* piano
+* flute
+* saxophone
+* trumpet
+* tramway
+* airplane
+* train
+* bus
+* car
+* boat
+* rocket
+* bike
+* trotinet
+* roller skate
+* skateboard
+* motorbike
