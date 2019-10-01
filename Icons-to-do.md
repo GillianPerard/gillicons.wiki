@@ -25,3 +25,17 @@
 * roller skate
 * skateboard
 * motorbike
+* fork
+* knife
+* plate
+* glass
+* wine glass
+* spoon
+* bottle
+* wine
+* bread
+* carot
+* apple
+* orange
+* pear
+* steack
