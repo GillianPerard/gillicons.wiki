@@ -38,5 +38,7 @@
 * [ ] apple
 * [ ] orange
 * [ ] pear
-* [ ] steack
-* [ ] shopping-cart
+* [ ] meat
+* [ ] shopping cart
+* [ ] thumb up
+* [ ] thumb down
