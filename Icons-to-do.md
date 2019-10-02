@@ -42,3 +42,4 @@
 * [ ] shopping cart
 * [ ] thumb up
 * [ ] thumb down
+* [ ] flag
