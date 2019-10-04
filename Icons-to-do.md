@@ -1,3 +1,8 @@
+* [ ] exclamation
+* [ ] exclamation circle
+* [ ] exclamation circle line
+* [ ] exclamation triangle
+* [ ] exclamation triangle line
 * [ ] phone
 * [ ] movie camera
 * [ ] soccer
