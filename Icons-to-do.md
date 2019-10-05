@@ -1,3 +1,7 @@
+* [ ] sharp
+* [ ] users
+* [ ] headphones
+* [ ] thumbtack
 * [ ] exclamation
 * [ ] exclamation circle
 * [ ] exclamation circle line
