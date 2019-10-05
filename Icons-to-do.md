@@ -1,12 +1,12 @@
-* [ ] sharp
-* [ ] users
-* [ ] headphones
+* [x] sharp
+* [x] users
+* [x] headphones
 * [ ] thumbtack
-* [ ] exclamation
-* [ ] exclamation circle
-* [ ] exclamation circle line
-* [ ] exclamation triangle
-* [ ] exclamation triangle line
+* [x] exclamation
+* [x] exclamation circle
+* [x] exclamation circle line
+* [x] exclamation triangle
+* [x] exclamation triangle line
 * [ ] phone
 * [ ] movie camera
 * [ ] soccer
